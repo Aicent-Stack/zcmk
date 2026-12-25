@@ -1,0 +1,74 @@
+{
+ "b_buy": {
+  "event_binding": {
+   "counterparty_half": "d31cde5ad71e61650a150fc79112b8c7cb65d0d6f4f23a63db82b2ce59f2d5ef",
+   "event_id": "97ca88464f2d23455c5714bad2e17ffb615e4f8a78bf549bfab3137982dcc4e6",
+   "h_a": "6f0fc58cd53096102cf934494ece2ab04acd282e541af6dfde76cd1488d1c85e",
+   "h_b": "d31cde5ad71e61650a150fc79112b8c7cb65d0d6f4f23a63db82b2ce59f2d5ef",
+   "own_half": "6f0fc58cd53096102cf934494ece2ab04acd282e541af6dfde76cd1488d1c85e"
+  },
+  "event_id": "97ca88464f2d23455c5714bad2e17ffb615e4f8a78bf549bfab3137982dcc4e6",
+  "h_a": "6f0fc58cd53096102cf934494ece2ab04acd282e541af6dfde76cd1488d1c85e",
+  "h_b": "d31cde5ad71e61650a150fc79112b8c7cb65d0d6f4f23a63db82b2ce59f2d5ef",
+  "kind": "zcmk-buyer-anchored-record",
+  "lease_expiry": "2027-06-25T00:00:00Z",
+  "mode": "sealed-record",
+  "original_receipt_digest": "644badc94b9f2c75430a46a959ef67e212ae42be521ed9040c969c2bb25a72f9",
+  "root_epoch": "2026-12",
+  "sig": "ce87a19defca81473c6cf53c2d7c12de168a53735349ab13dad73206a9ac2f1df58358e37a246bd184a09d9d3e7b99e4aa98d23202f9f588f18c9e5534b81b0d"
+ },
+ "b_sup": {
+  "event_binding": {
+   "counterparty_half": "6f0fc58cd53096102cf934494ece2ab04acd282e541af6dfde76cd1488d1c85e",
+   "event_id": "97ca88464f2d23455c5714bad2e17ffb615e4f8a78bf549bfab3137982dcc4e6",
+   "h_a": "6f0fc58cd53096102cf934494ece2ab04acd282e541af6dfde76cd1488d1c85e",
+   "h_b": "d31cde5ad71e61650a150fc79112b8c7cb65d0d6f4f23a63db82b2ce59f2d5ef",
+   "own_half": "d31cde5ad71e61650a150fc79112b8c7cb65d0d6f4f23a63db82b2ce59f2d5ef"
+  },
+  "event_id": "97ca88464f2d23455c5714bad2e17ffb615e4f8a78bf549bfab3137982dcc4e6",
+  "h_a": "6f0fc58cd53096102cf934494ece2ab04acd282e541af6dfde76cd1488d1c85e",
+  "h_b": "d31cde5ad71e61650a150fc79112b8c7cb65d0d6f4f23a63db82b2ce59f2d5ef",
+  "kind": "zcmk-supplier-anchored-record",
+  "lease_expiry": "2027-06-25T00:00:00Z",
+  "mode": "sealed-record",
+  "original_receipt_digest": "285c6a76a9631ac34eff438965cb649bb3b3424f5ec473b10869d8261d46797b",
+  "root_epoch": "2026-12",
+  "sig": "ba64f50557c4d325abbb62e45ca8b1852c52819743a0505cb6c0400b140c7e330005a6f11f6a3fcf902978a827a12b8325efe5b6447f70a7355348da65cb6205"
+ },
+ "c": {
+  "address": "iqa://d96078917368c34d1c6d10ef772663b3.forge.iqa",
+  "b_buy_digest": "46e23e4fbed11cb9d13b474d2b2e7129188752b5f0c73cb91a27abf92c4624e0",
+  "b_sup_digest": "461959d3250b3dd823527d846a1627346979907fa8d6c5e335f8b4e859ad413a",
+  "cred_serial": "zcmk-2026-12-26-01",
+  "event_id": "97ca88464f2d23455c5714bad2e17ffb615e4f8a78bf549bfab3137982dcc4e6",
+  "h_a": "6f0fc58cd53096102cf934494ece2ab04acd282e541af6dfde76cd1488d1c85e",
+  "h_b": "d31cde5ad71e61650a150fc79112b8c7cb65d0d6f4f23a63db82b2ce59f2d5ef",
+  "kind": "zcmk-clearing-anchor",
+  "lease_expiry": "2027-06-25T00:00:00Z",
+  "mode": "sealed-record",
+  "root_epoch": "2026-12",
+  "scoped_fp": "10907a5e61830279",
+  "seal_seq": 20,
+  "sig": "8374ac9f52c8ee757d49bb1ccabc7304a2a649bc8704a4d34c7f91e06d059fb1bfbcf1a1c5de51583296e07ca7b3c408240c184aa1e05e320b25a1a82ea8750d"
+ },
+ "original_buy": {
+  "event_binding": {
+   "counterparty_half": "d31cde5ad71e61650a150fc79112b8c7cb65d0d6f4f23a63db82b2ce59f2d5ef",
+   "event_id": "97ca88464f2d23455c5714bad2e17ffb615e4f8a78bf549bfab3137982dcc4e6",
+   "h_a": "6f0fc58cd53096102cf934494ece2ab04acd282e541af6dfde76cd1488d1c85e",
+   "h_b": "d31cde5ad71e61650a150fc79112b8c7cb65d0d6f4f23a63db82b2ce59f2d5ef",
+   "own_half": "6f0fc58cd53096102cf934494ece2ab04acd282e541af6dfde76cd1488d1c85e"
+  },
+  "kind": "original-scene-receipt-compute"
+ },
+ "original_sup": {
+  "event_binding": {
+   "counterparty_half": "6f0fc58cd53096102cf934494ece2ab04acd282e541af6dfde76cd1488d1c85e",
+   "event_id": "97ca88464f2d23455c5714bad2e17ffb615e4f8a78bf549bfab3137982dcc4e6",
+   "h_a": "6f0fc58cd53096102cf934494ece2ab04acd282e541af6dfde76cd1488d1c85e",
+   "h_b": "d31cde5ad71e61650a150fc79112b8c7cb65d0d6f4f23a63db82b2ce59f2d5ef",
+   "own_half": "d31cde5ad71e61650a150fc79112b8c7cb65d0d6f4f23a63db82b2ce59f2d5ef"
+  },
+  "kind": "original-scene-receipt-compute"
+ }
+}
